@@ -2,7 +2,6 @@ package org.example.buildoclock;
 
 import javafx.animation.*;
 import javafx.fxml.FXML;
-import javafx.fxml.FXMLLoader;
 import javafx.fxml.Initializable;
 import javafx.geometry.Pos;
 import javafx.scene.Scene;
@@ -14,25 +13,17 @@ import javafx.scene.image.ImageView;
 import javafx.scene.layout.BorderPane;
 import javafx.scene.layout.HBox;
 import javafx.scene.layout.StackPane;
-import javafx.scene.layout.VBox;
 import javafx.scene.paint.Color;
 import javafx.stage.Stage;
 import javafx.util.Duration;
 import org.example.buildoclock.builder.HBoxDrawPane;
 import org.example.buildoclock.builder.HBoxSavePane;
 import org.example.buildoclock.constant.CommonConstant;
-
 import java.io.File;
-import java.io.IOException;
 import java.net.URL;
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
-import java.util.Arrays;
-import java.util.HashMap;
-import java.util.Map;
 import java.util.ResourceBundle;
-
-import static java.util.Map.entry;
 import static org.example.buildoclock.constant.CommonConstant.dividePng;
 
 public class ClockController implements Initializable {
@@ -54,16 +45,12 @@ public class ClockController implements Initializable {
 
     public void setMainWindow(Stage mainWindow) {
         this.mainWindow = mainWindow;
-
-
-
-
     }
 
     private void startDigitalClock() {
         updateClock();
         timeline = new Timeline(
-            new KeyFrame(Duration.seconds(60), e -> updateClock())
+            new KeyFrame(Duration.seconds(10), e -> updateClock())
         );
         timeline.setCycleCount(Timeline.INDEFINITE);
         timeline.play();
@@ -73,7 +60,6 @@ public class ClockController implements Initializable {
         LocalDateTime now = LocalDateTime.now();
         DateTimeFormatter formatter = DateTimeFormatter.ofPattern("HH:mm:ss");
 
-        System.out.println("Hour : " + formatter + " minute : " + now.getMinute());
         int hour = now.getHour();
         int minute = now.getMinute();
         int hourSt = 0, hourNd = 0, minuteSt = 0, minuteNd = 0;
@@ -85,8 +71,6 @@ public class ClockController implements Initializable {
         if (minute >= 10) {
             minuteSt = minute / 10;
         }
-        System.out.println("Hour each : " + hourSt + " , : " + hourNd);
-        System.out.println("Minute each : " + minuteSt + " , : " + minuteNd);
         String[] imgArr = {CommonConstant.imgMap.get(hourSt),
                 CommonConstant.imgMap.get(hourNd),
                 CommonConstant.dividePng,

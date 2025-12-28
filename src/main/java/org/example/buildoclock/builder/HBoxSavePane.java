@@ -26,9 +26,6 @@ import java.awt.image.RenderedImage;
 import java.io.File;
 import java.io.IOException;
 
-import static org.example.buildoclock.constant.CommonConstant.CANVAS_WIDTH;
-import static org.example.buildoclock.constant.CommonConstant.IMG_WIDTH;
-
 public class HBoxSavePane {
     private HBox optionPane;
     Button clearButton;
