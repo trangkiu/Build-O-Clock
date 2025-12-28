@@ -1,0 +1,200 @@
+/* Retro Pixel Styling */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+/* Canvas Styling - Retro CRT Monitor Look */
+.canvas {
+    -fx-border-color: #000000;
+    -fx-border-width: 4px;
+    -fx-border-style: solid;
+    -fx-background-color: #1a1a1a;
+    -fx-effect: innershadow(three-pass-box, #00ff00, 2, 0, 0, 0);
+}
+
+/* Button Styling - 8-bit Pixel Style */
+.button {
+    -fx-background-color: #0080ff;
+    -fx-background-radius: 0;
+    -fx-border-radius: 0;
+    -fx-border-color: #ffffff #404040 #404040 #ffffff;
+    -fx-border-width: 2px;
+    -fx-border-style: solid;
+    -fx-text-fill: #ffffff;
+    -fx-font-family: 'Press Start 2P', monospace;
+    -fx-font-size: 6px;
+    -fx-padding: 6 10 6 10;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(one-pass-box, #000000, 0, 1, 1, 1);
+}
+
+.button:hover {
+    -fx-background-color: #40a0ff;
+    -fx-border-color: #ffff00 #800080 #800080 #ffff00;
+    -fx-translate-x: -1;
+    -fx-translate-y: -1;
+}
+
+.button:pressed {
+    -fx-background-color: #004080;
+    -fx-border-color: #404040 #ffffff #ffffff #404040;
+    -fx-translate-x: 1;
+    -fx-translate-y: 1;
+    -fx-effect: none;
+}
+
+/* Special styling for Clear button - Red 8-bit style */
+#clearButton {
+    -fx-background-color: #ff0000;
+    -fx-border-color: #ffffff #800000 #800000 #ffffff;
+}
+
+#clearButton:hover {
+    -fx-background-color: #ff4040;
+    -fx-border-color: #ffff00 #400000 #400000 #ffff00;
+}
+
+#clearButton:pressed {
+    -fx-background-color: #800000;
+    -fx-border-color: #400000 #ffffff #ffffff #400000;
+}
+
+/* Special styling for Fill button - Purple 8-bit style */
+#fillButton {
+    -fx-background-color: #8000ff;
+    -fx-border-color: #ffffff #400080 #400080 #ffffff;
+}
+
+#fillButton:hover {
+    -fx-background-color: #a040ff;
+    -fx-border-color: #ffff00 #200040 #200040 #ffff00;
+}
+
+#fillButton:pressed {
+    -fx-background-color: #400080;
+    -fx-border-color: #200040 #ffffff #ffffff #200040;
+}
+
+/* Special styling for Start button - Green 8-bit style */
+#playButton {
+    -fx-background-color: #00ff00;
+    -fx-border-color: #ffffff #008000 #008000 #ffffff;
+    -fx-text-fill: #000000;
+}
+
+#playButton:hover {
+    -fx-background-color: #40ff40;
+    -fx-border-color: #ffff00 #004000 #004000 #ffff00;
+}
+
+#playButton:pressed {
+    -fx-background-color: #008000;
+    -fx-border-color: #004000 #ffffff #ffffff #004000;
+    -fx-text-fill: #ffffff;
+}
+
+/* Special styling for Save button - Yellow 8-bit style */
+#saveButton {
+    -fx-background-color: #ffff00;
+    -fx-border-color: #ffffff #808000 #808000 #ffffff;
+    -fx-text-fill: #000000;
+}
+
+#saveButton:hover {
+    -fx-background-color: #ffff80;
+    -fx-border-color: #ffffff #404000 #404000 #ffffff;
+}
+
+#saveButton:pressed {
+    -fx-background-color: #808000;
+    -fx-border-color: #404000 #ffffff #ffffff #404000;
+    -fx-text-fill: #ffffff;
+}
+
+/* RadioButton Styling - 8-bit Retro */
+.radio-button {
+    -fx-text-fill: #00ff00;
+    -fx-font-family: 'Press Start 2P', monospace;
+    -fx-font-size: 6px;
+}
+
+.radio-button .radio {
+    -fx-background-color: #000000;
+    -fx-border-color: #ffffff #808080 #808080 #ffffff;
+    -fx-border-width: 1px;
+    -fx-background-radius: 0;
+    -fx-border-radius: 0;
+    -fx-min-width: 10px;
+    -fx-max-width: 10px;
+    -fx-min-height: 10px;
+    -fx-max-height: 10px;
+}
+
+.radio-button:selected .radio {
+    -fx-background-color: #00ff00;
+    -fx-border-color: #ffffff #404040 #404040 #ffffff;
+}
+
+/* Slider Styling - Pixelated */
+.slider {
+    -fx-background-color: #404040;
+    -fx-pref-height: 16px;
+}
+
+.slider .track {
+    -fx-background-color: #808080;
+    -fx-background-radius: 0;
+    -fx-border-color: #404040 #ffffff #ffffff #404040;
+    -fx-border-width: 1px;
+    -fx-pref-height: 8px;
+}
+
+.slider .thumb {
+    -fx-background-color: #00ff00;
+    -fx-background-radius: 0;
+    -fx-border-color: #ffffff #008000 #008000 #ffffff;
+    -fx-border-width: 1px;
+    -fx-pref-width: 12px;
+    -fx-pref-height: 12px;
+}
+
+/* TextField Styling - Retro Terminal */
+.text-field {
+    -fx-background-color: #000000;
+    -fx-text-fill: #00ff00;
+    -fx-font-family: 'Press Start 2P', monospace;
+    -fx-font-size: 6px;
+    -fx-border-color: #808080 #ffffff #ffffff #808080;
+    -fx-border-width: 1px;
+    -fx-border-radius: 0;
+    -fx-background-radius: 0;
+    -fx-prompt-text-fill: #008000;
+    -fx-padding: 3px;
+}
+
+/* ColorPicker Styling - 8-bit Style */
+.color-picker {
+    -fx-background-color: #c0c0c0;
+    -fx-background-radius: 0;
+    -fx-border-radius: 0;
+    -fx-border-color: #ffffff #808080 #808080 #ffffff;
+    -fx-border-width: 2px;
+}
+
+/* HBox (Option Pane) Styling - Retro Panel */
+.option-pane {
+    -fx-background-color: #c0c0c0;
+    -fx-border-color: #ffffff #808080 #808080 #ffffff;
+    -fx-border-width: 2px 0 2px 0;
+}
+
+/* Separator Styling - Pixel Lines */
+.separator:vertical {
+    -fx-background-color: #808080;
+    -fx-border-color: #404040 #ffffff #ffffff #404040;
+    -fx-border-width: 0 1px 0 1px;
+}
+
+/* Root styling for retro background */
+.root {
+    -fx-background-color: #404040;
+    -fx-font-family: 'Press Start 2P', monospace;
+}
